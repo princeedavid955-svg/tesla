@@ -1,0 +1,21 @@
+.energy-menu {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 4rem;
+    text-align: center;
+    padding: 4rem;
+}
+
+.item img {
+    width: 10vw;
+}
+
+.item h3 {
+    margin: 2rem 0;
+}
+
+.item a {
+    margin: 5px;
+    text-decoration: none;
+    color: black;
+}
